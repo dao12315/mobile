@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "420086724586",
+    "firebase_url": "https://nguyendao-448d8-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nguyendao-448d8",
+    "storage_bucket": "nguyendao-448d8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:420086724586:android:3205b960a86f12eff26493",
+        "android_client_info": {
+          "package_name": "com.newtask"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDqNWQ9-ANFC8u4kvOuB2IDrgeOskb0SUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
